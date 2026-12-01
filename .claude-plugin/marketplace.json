@@ -10,11 +10,11 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ehartye/agent-sprites.git",
-        "ref": "v0.106.0",
-        "sha": "ad7555cf045399305cd029efbe5c783b6e272fa6"
+        "ref": "v0.107.0",
+        "sha": "9198358bb7a7b040fdbc817f3a94426327c46c0c"
       },
       "description": "Editable pixel-art authoring for agents: reusable parts, independent child animation, exact frame timing, construction replay, offline normal-map lighting, paired atlases, GIF proofs and a shared live workbench.",
-      "version": "0.106.0",
+      "version": "0.107.0",
       "author": {
         "name": "ehartye"
       },
