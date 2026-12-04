@@ -10,11 +10,11 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ehartye/agent-sprites.git",
-        "ref": "v0.108.1",
-        "sha": "6abcc02e3f29703dae59b5163513d134206d2e46"
+        "ref": "v0.109.0",
+        "sha": "5487c9c6170967e05b9c5a70ca8101ec69443b2f"
       },
       "description": "Editable pixel-art authoring for agents: reusable parts, independent child animation, exact frame timing, construction replay, offline normal-map lighting, paired atlases, GIF proofs and a shared live workbench.",
-      "version": "0.108.1",
+      "version": "0.109.0",
       "author": {
         "name": "ehartye"
       },
@@ -42,11 +42,11 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ehartye/agent-meshes.git",
-        "ref": "v0.50.1",
-        "sha": "f6bc707c72aa211b24b094c3eb7d39829dd86580"
+        "ref": "v0.51.0",
+        "sha": "457e2fea2a8c2695400687431ec9afe468ec9331"
       },
       "description": "Named-part 3D authoring for coding agents: rigged, animated GLBs, verified builds and offline previews. Native Blender builds support declared files/trees, fixed environments, project roots, pins, shared defaults, batch hashing and bounded rollback reuse. Static-prop Unreal checks report geometry, collision and import settings, accept explicit import options and include signed-axis calibration. Mesh-from-arrays preserves UV and FLOAT_COLOR masks. Managed identity excludes generated Python bytecode; native previews inspect active vertex RGB. Includes researched tool selection for Blender Python, Unreal procedural meshes, R3F, Godot, Unity and code-CAD, project-owned face recipes, rig banks and character craft. A local animation library page imports Mixamo downloads into your own private folder with mannequin GIF previews, motion summaries, tags, copyable move sets and git sync. Eight skills cover selection, setup, authoring, rigging, animations, building, believable form and quality review.",
-      "version": "0.50.1",
+      "version": "0.51.0",
       "author": {
         "name": "ehartye"
       },
@@ -74,11 +74,11 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ehartye/agent-beeps.git",
-        "ref": "v0.40.0",
-        "sha": "835c549c207bffc2647a911100f929bd2dee564a"
+        "ref": "v0.41.0",
+        "sha": "da0063d4e75b56ba55d37842e9772908fdb42f8d"
       },
       "description": "Procedural and recorded-source hybrid game/UI SFX, plus procedural game music for coding agents: editable Web Audio patches and songs, deterministic sample preparation, portable source bundles, verified baked/live delivery, measurements, craft lint and owner auditions with a learned taste model.",
-      "version": "0.40.0",
+      "version": "0.41.0",
       "author": {
         "name": "ehartye"
       },
@@ -106,11 +106,11 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ehartye/agent-engine.git",
-        "ref": "v0.35.0",
-        "sha": "51e84315b29edffbebcb549af30bd3f1784744ef"
+        "ref": "v0.35.1",
+        "sha": "656aa5ec750dd47d579ddf83da0c7c33e12108bd"
       },
       "description": "Skills for game-engine selection and for building and verifying games with agent-sprites, agent-meshes and agent-beeps assets across Unity, Godot and web engines (three.js, React Three Fiber, Babylon.js). Includes runnable web 3D examples with GPU verifiers. The Unreal importer, system, native game and UEFN skills are in agent-unreal, and the Phaser skills are in agent-phaser. Saved import, cook and runtime acceptance remain separate.",
-      "version": "0.35.0",
+      "version": "0.35.1",
       "author": {
         "name": "ehartye"
       },
@@ -122,11 +122,11 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ehartye/agent-phaser.git",
-        "ref": "v0.1.13",
-        "sha": "d1ebf809ddf3d23e1f2553b9b45aa0bdfeb99619"
+        "ref": "v0.1.14",
+        "sha": "989458ab8ba9de5df34f5bb73a93cf0f9af0062b"
       },
       "description": "Skills for building, debugging and proving Phaser 4 games from a coding agent, with browser probes and a test harness behind the claims; pairs with agent-sprites, agent-meshes and agent-beeps assets.",
-      "version": "0.1.13",
+      "version": "0.1.14",
       "author": {
         "name": "ehartye"
       },
@@ -138,11 +138,11 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ehartye/agent-unreal.git",
-        "ref": "v0.38.3",
-        "sha": "993eab24d9ae9b95fe39ef53f94f4718d4663f65"
+        "ref": "v0.39.0",
+        "sha": "3a291572d386a39026c194c2b19311af16b1ddca"
       },
       "description": "Skills for working in Unreal Engine 5.8 from a coding agent: choose the engine system that fits a goal, with a reference per system (Lumen, Nanite, Virtual Shadow Maps, Niagara, Gameplay Ability System, Enhanced Input, AI, Sequencer, networking and more); audit a project's structure, tests and performance practice against Epic's documentation and plan the fixes; build, package and profile a native C++ game; import sprites, meshes and sounds with a guarded importer; and author for UEFN. Includes example scripts that list plugin states, dump the Python surface and build and validate Niagara scenes.",
-      "version": "0.38.3",
+      "version": "0.39.0",
       "author": {
         "name": "ehartye"
       },
@@ -283,11 +283,11 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ehartye/agent-tests.git",
-        "ref": "v0.15.0",
-        "sha": "8f9db13fe86720117d1064d73a59c51ae8b32ecb"
+        "ref": "v0.16.0",
+        "sha": "1d79c98c5b731b88cf432c2bf36f84e2bf3efb7f"
       },
       "description": "Test-efficiency toolkit for coding agents: structure tests by project phase and risk, audit a suite for redundant, shim, worktree-hostile, unwired, over-frequent and costly native UI tests, and remediate with evidence.",
-      "version": "0.15.0",
+      "version": "0.16.0",
       "author": {
         "name": "ehartye"
       },
@@ -363,11 +363,11 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ehartye/agent-judgement.git",
-        "ref": "v0.1.2",
-        "sha": "c7fd9941aa9a33effe0a070478c86414d3dcb367"
+        "ref": "v0.2.0",
+        "sha": "914a019274ead3b642d30a81ee9b49f7a6345777"
       },
       "description": "Guided decision making for Claude Code and Codex: frame the question, write down where you lean, widen the options, weigh them one thing at a time, test the favourite, commit with a forecast, and come back to learn. One JSON record per decision and an offline HTML board, no runtime. Three skills: judgement-decide, judgement-look-back, judgement-board.",
-      "version": "0.1.2",
+      "version": "0.2.0",
       "author": {
         "name": "ehartye"
       },
