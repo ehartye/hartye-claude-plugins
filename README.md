@@ -30,6 +30,7 @@ analytics, sprite, layered vector and 3D model authoring, web-app video producti
 /plugin install agent-sa@hartye-plugins
 /plugin install agent-stack@hartye-plugins
 /plugin install agent-judgement@hartye-plugins
+/plugin install agent-felucca@hartye-plugins
 ```
 
 ## Available Plugins
@@ -59,6 +60,7 @@ analytics, sprite, layered vector and 3D model authoring, web-app video producti
 | [agent-sa](https://github.com/ehartye/agent-sa) | AI solutions architect workflow: turn a customer use case into one validated engagement file, then generate architecture diagrams, a self-contained deck, a demo runbook, a gated estimate and a delivery handoff from it. Six skills: sa-discover, sa-frame, sa-architect, sa-prototype, sa-scope, sa-deliver. Node.js 22+, no dependencies. |
 | [agent-stack](https://github.com/ehartye/agent-stack) | Compare and select frontier models, cloud agent backends and frontend stacks for AI products on AWS, Azure and Google Cloud: dated sourced facts, hard-constraint gates, per-route capacity arithmetic and checked decision records. Three skills: stack-models, stack-backend, stack-frontend. Node.js 22+, no dependencies. |
 | [agent-judgement](https://github.com/ehartye/agent-judgement) | Guided decision making: seven stages from framing to a look back, each person's first view kept, evidence in four bins, forecasts that can be marked, one JSON record per decision and an offline HTML board; no runtime |
+| [agent-felucca](https://github.com/ehartye/agent-felucca) | MIT-licensed 6-engine 48 kHz C/WASM synthesizer (`Felucca-Engines`), strict patch and 4-track pattern schemas, zero-C-compiler Float32 JS/TS custom-engine SDK, plain-HTTP LAN WAV preview, and native 48 kHz WAV handoff to `agent-beeps`; [live WASM showcase](https://ehartye.github.io/agent-felucca/) |
 
 ### Agent Workflow in Codex
 
@@ -160,6 +162,19 @@ Agents seal a prediction, then send you a link to the listening page (`http://<h
 plus an IP-address link for phones). Keep and dud a lineup, duel the keepers, nudge the winner brighter,
 darker, punchier or shorter, and ship it into the project's kit. Your explicit choices build a taste profile
 across projects (`beeps taste show`); other machines need the firewall to allow Node on port 47301.
+
+### Agent Felucca setup
+
+After installing or updating `agent-felucca`, run `/agent-felucca:felucca-setup` in Claude Code or
+`$agent-felucca:felucca-setup` in Codex. Setup copies the fingerprinted runtime and prebuilt standalone
+`felucca.wasm` outside the plugin cache and installs production npm dependencies. Node.js 24 or newer is
+required; no Chromium, FFmpeg, Docker, or C compiler is needed at runtime.
+
+Three skills (`felucca-setup`, `felucca-synth`, `felucca-engine`) render strict `felucca/patch@1` and
+4-track `felucca/pattern@1` specs at 48 kHz across the six MIT `Felucca-Engines` (`ANALOG`, `PHASE`, `LOFI`,
+`TRIO`, `WHEEL`, `NOISE`), scaffold and DSP-verify custom Float32 JS/TS engines in-process, serve plain-HTTP
+LAN WAV previews on port 47401, and hand off canonical 48 kHz WAVs directly to `agent-beeps`. See the
+[live WASM showcase and Patch Lab](https://ehartye.github.io/agent-felucca/).
 
 ### Agent Prose setup
 
