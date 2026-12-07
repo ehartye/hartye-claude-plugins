@@ -379,16 +379,32 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ehartye/agent-felucca.git",
-        "ref": "v0.2.0",
-        "sha": "42de7f10ac87c534a7e3fd84a616c2a81308cffa"
+        "ref": "v0.2.1",
+        "sha": "9f4d971b5a2e2a54c3813c5a0bdc836ec7cdb379"
       },
       "description": "MIT-licensed C/WASM multi-engine synthesizer, dynamic JS/TS engine SDK, and LAN WAV preview for coding agents.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "author": {
         "name": "ehartye"
       },
       "repository": "https://github.com/ehartye/agent-felucca",
       "license": "MIT"
+    },
+    {
+      "name": "agent-vizard",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ehartye/agent-vizard.git",
+        "ref": "v0.1.0",
+        "sha": "9a07028db61fd96f08f7eb8c1d3971a74a759491"
+      },
+      "description": "MPL-2.0 audio-reactive visual synthesizer, 9-scene music-video/GIF renderer, custom GLSL shader stage, and LAN/hardware VJ preview for coding agents (built on VizardFM; pairs with agent-felucca and agent-beeps).",
+      "version": "0.1.0",
+      "author": {
+        "name": "ehartye"
+      },
+      "repository": "https://github.com/ehartye/agent-vizard",
+      "license": "MPL-2.0"
     }
   ]
 }
