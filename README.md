@@ -31,6 +31,7 @@ analytics, sprite, layered vector and 3D model authoring, web-app video producti
 /plugin install agent-stack@hartye-plugins
 /plugin install agent-judgement@hartye-plugins
 /plugin install agent-felucca@hartye-plugins
+/plugin install agent-vizard@hartye-plugins
 ```
 
 ## Available Plugins
@@ -61,6 +62,7 @@ analytics, sprite, layered vector and 3D model authoring, web-app video producti
 | [agent-stack](https://github.com/ehartye/agent-stack) | Compare and select frontier models, cloud agent backends and frontend stacks for AI products on AWS, Azure and Google Cloud: dated sourced facts, hard-constraint gates, per-route capacity arithmetic and checked decision records. Three skills: stack-models, stack-backend, stack-frontend. Node.js 22+, no dependencies. |
 | [agent-judgement](https://github.com/ehartye/agent-judgement) | Guided decision making: seven stages from framing to a look back, each person's first view kept, evidence in four bins, forecasts that can be marked, one JSON record per decision and an offline HTML board; no runtime |
 | [agent-felucca](https://github.com/ehartye/agent-felucca) | MIT-licensed 9-engine 48 kHz C/WASM synthesizer (`ANALOG`, `PHASE`, `LOFI`, `TRIO`, `WHEEL`, `NOISE`, `FM6`, `PHYS`, `DRUM`), LFOs and stereo chorus/delay/reverb FX, strict patch and 4-track pattern schemas, zero-C-compiler Float32 JS/TS custom-engine SDK, plain-HTTP LAN WAV preview, and native 48 kHz WAV handoff to `agent-beeps`; [live WASM showcase](https://ehartye.github.io/agent-felucca/) |
+| [agent-vizard](https://github.com/ehartye/agent-vizard) | MPL-2.0 audio-reactive visual synthesizer (built on VizardFM): 9 dual-target engines (*Vizard Hat*, *EYESY Orbit*, *Tek P31 Scope*, *Atari C240*, *LZX Rasterizer*, *DX7 Wireframe*, *Horizon World*, *Zenith World*, *Talking Head*) + Custom GLSL shaders, 28 palettes, 15 VJ stingers, deterministic Node 24 FFT/onset/timeline compiler, stepped Playwright + `ffmpeg-static` MP4/GIF/WebM & contact-sheet renderer, LAN preview, and hardware `.syx` export; [live Broadcast Playground](https://ehartye.github.io/agent-vizard/) |
 
 ### Agent Workflow in Codex
 
@@ -174,8 +176,21 @@ Three skills (`felucca-setup`, `felucca-synth`, `felucca-engine`) render strict 
 4-track `felucca/pattern@1` specs at 48 kHz across nine MIT C/WASM engines (`ANALOG`, `PHASE`, `LOFI`,
 `TRIO`, `WHEEL`, `NOISE`, `FM6`, `PHYS`, `DRUM`) with per-part LFOs and unified stereo chorus/delay/reverb
 send FX, scaffold and DSP-verify custom Float32 JS/TS engines in-process, serve plain-HTTP LAN WAV previews
-on port 47401, and hand off canonical 48 kHz WAVs directly to `agent-beeps`. See the
+on port 47401, and hand off canonical 48 kHz WAVs directly to `agent-beeps` and `agent-vizard`. See the
 [live 9-engine WASM showcase and Patch Lab](https://ehartye.github.io/agent-felucca/).
+
+### Agent Vizard setup
+
+After installing or updating `agent-vizard`, run `/agent-vizard:vizard-setup` in Claude Code or
+`$agent-vizard:vizard-setup` in Codex. Setup copies the fingerprinted runtime outside the plugin cache,
+installs production dependencies (including `ffmpeg-static`), and installs Playwright Chromium. Node.js 24
+or newer is required.
+
+Two skills (`vizard-setup`, `vizard-compose`) author declarative `vizard/project@1` audio-reactive visual
+timelines and custom GLSL shaders for WAV tracks (including `agent-felucca` and `agent-beeps`), render
+deterministic 60 fps `.mp4`/`.gif`/`.webm` videos and labeled visual contact sheets, serve a plain-HTTP
+LAN preview stage with WebMIDI FM-1 output, and export `.syx` hardware presets. See the
+[live Dual-Monitor Broadcast Playground](https://ehartye.github.io/agent-vizard/).
 
 ### Agent Prose setup
 
