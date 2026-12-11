@@ -379,11 +379,11 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ehartye/agent-felucca.git",
-        "ref": "v0.2.1",
-        "sha": "9f4d971b5a2e2a54c3813c5a0bdc836ec7cdb379"
+        "ref": "v0.3.1",
+        "sha": "2b05b85e1ff05bc125e3af924b990579e21e52ec"
       },
-      "description": "MIT-licensed C/WASM multi-engine synthesizer, dynamic JS/TS engine SDK, and LAN WAV preview for coding agents.",
-      "version": "0.2.1",
+      "description": "MIT-licensed C/WASM multi-engine synthesizer, dynamic JS/TS engine SDK, live in-browser AudioWorklet host, and LAN WAV preview for coding agents.",
+      "version": "0.3.1",
       "author": {
         "name": "ehartye"
       },
@@ -395,11 +395,11 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ehartye/agent-vizard.git",
-        "ref": "v0.2.0",
-        "sha": "d7dd03f33302841ee519a1893f30de43ff77526c"
+        "ref": "v0.3.0",
+        "sha": "be1cd4f558d2456099f725b836613e061e16d11a"
       },
-      "description": "MPL-2.0 audio-reactive visual synthesizer, 9-scene music-video/GIF renderer with agent-sprites pixel-art layers, custom GLSL shader stage, and LAN/hardware VJ preview for coding agents (built on VizardFM; pairs with agent-felucca, agent-sprites and agent-beeps).",
-      "version": "0.2.0",
+      "description": "MPL-2.0 audio-reactive visual synthesizer, 9-scene music-video/GIF renderer with agent-sprites pixel-art layers, custom GLSL shader stage, live VizardSource textures for web pages and games, and LAN/hardware VJ preview for coding agents (built on VizardFM; pairs with agent-felucca, agent-sprites and agent-beeps).",
+      "version": "0.3.0",
       "author": {
         "name": "ehartye"
       },
