@@ -395,11 +395,11 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ehartye/agent-vizard.git",
-        "ref": "v0.1.0",
-        "sha": "9a07028db61fd96f08f7eb8c1d3971a74a759491"
+        "ref": "v0.2.0",
+        "sha": "d7dd03f33302841ee519a1893f30de43ff77526c"
       },
-      "description": "MPL-2.0 audio-reactive visual synthesizer, 9-scene music-video/GIF renderer, custom GLSL shader stage, and LAN/hardware VJ preview for coding agents (built on VizardFM; pairs with agent-felucca and agent-beeps).",
-      "version": "0.1.0",
+      "description": "MPL-2.0 audio-reactive visual synthesizer, 9-scene music-video/GIF renderer with agent-sprites pixel-art layers, custom GLSL shader stage, and LAN/hardware VJ preview for coding agents (built on VizardFM; pairs with agent-felucca, agent-sprites and agent-beeps).",
+      "version": "0.2.0",
       "author": {
         "name": "ehartye"
       },
