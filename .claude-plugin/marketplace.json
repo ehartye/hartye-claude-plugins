@@ -379,11 +379,11 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ehartye/agent-felucca.git",
-        "ref": "v0.3.1",
-        "sha": "2b05b85e1ff05bc125e3af924b990579e21e52ec"
+        "ref": "v0.4.0",
+        "sha": "93e75b5e6588a20d6ef74b3f8c8522e031402e1c"
       },
       "description": "MIT-licensed C/WASM multi-engine synthesizer, dynamic JS/TS engine SDK, live in-browser AudioWorklet host, and LAN WAV preview for coding agents.",
-      "version": "0.3.1",
+      "version": "0.4.0",
       "author": {
         "name": "ehartye"
       },
