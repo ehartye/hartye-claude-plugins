@@ -74,11 +74,11 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ehartye/agent-beeps.git",
-        "ref": "v0.41.0",
-        "sha": "da0063d4e75b56ba55d37842e9772908fdb42f8d"
+        "ref": "v0.42.0",
+        "sha": "0438d812d7ca8cf3e468658d56498596170ddfec"
       },
       "description": "Procedural and recorded-source hybrid game/UI SFX, plus procedural game music for coding agents: editable Web Audio patches and songs, deterministic sample preparation, portable source bundles, verified baked/live delivery, measurements, craft lint and owner auditions with a learned taste model.",
-      "version": "0.41.0",
+      "version": "0.42.0",
       "author": {
         "name": "ehartye"
       },
