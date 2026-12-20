@@ -192,20 +192,6 @@
       "license": "MIT"
     },
     {
-      "name": "agent-stalker",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/ehartye/agent-stalker.git"
-      },
-      "description": "Track agent team task assignment, messages, and tool use across Claude Code sessions into SQLite with queryable CLI and web dashboard",
-      "version": "0.5.1",
-      "author": {
-        "name": "ehartye"
-      },
-      "repository": "https://github.com/ehartye/agent-stalker",
-      "license": "MIT"
-    },
-    {
       "name": "md-publisher",
       "source": {
         "source": "url",
@@ -340,22 +326,6 @@
         "name": "ehartye"
       },
       "repository": "https://github.com/ehartye/agent-stack",
-      "license": "MIT"
-    },
-    {
-      "name": "agent-judgement",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/ehartye/agent-judgement.git",
-        "ref": "v0.2.0",
-        "sha": "914a019274ead3b642d30a81ee9b49f7a6345777"
-      },
-      "description": "Guided decision making for Claude Code and Codex: frame the question, write down where you lean, widen the options, weigh them one thing at a time, test the favourite, commit with a forecast, and come back to learn. One JSON record per decision and an offline HTML board, no runtime. Three skills: judgement-decide, judgement-look-back, judgement-board.",
-      "version": "0.2.0",
-      "author": {
-        "name": "ehartye"
-      },
-      "repository": "https://github.com/ehartye/agent-judgement",
       "license": "MIT"
     },
     {
