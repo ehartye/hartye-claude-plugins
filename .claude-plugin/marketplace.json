@@ -10,11 +10,11 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ehartye/agent-sprites.git",
-        "ref": "v0.109.0",
-        "sha": "5487c9c6170967e05b9c5a70ca8101ec69443b2f"
+        "ref": "v0.109.1",
+        "sha": "470e8e6bc4bb03d5de716a62bf6255cb78778565"
       },
       "description": "Editable pixel-art authoring for agents: reusable parts, independent child animation, exact frame timing, construction replay, offline normal-map lighting, paired atlases, GIF proofs and a shared live workbench.",
-      "version": "0.109.0",
+      "version": "0.109.1",
       "author": {
         "name": "ehartye"
       },
@@ -74,11 +74,11 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ehartye/agent-beeps.git",
-        "ref": "v0.42.0",
-        "sha": "0438d812d7ca8cf3e468658d56498596170ddfec"
+        "ref": "v0.43.0",
+        "sha": "9288be2878c11d4a9e226dca2f47e47b451d1031"
       },
       "description": "Procedural and recorded-source hybrid game/UI SFX, plus procedural game music for coding agents: editable Web Audio patches and songs, deterministic sample preparation, portable source bundles, verified baked/live delivery, measurements, craft lint and owner auditions with a learned taste model.",
-      "version": "0.42.0",
+      "version": "0.43.0",
       "author": {
         "name": "ehartye"
       },
@@ -326,6 +326,22 @@
         "name": "ehartye"
       },
       "repository": "https://github.com/ehartye/agent-stack",
+      "license": "MIT"
+    },
+    {
+      "name": "agent-judgement",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ehartye/agent-judgement.git",
+        "ref": "v0.2.1",
+        "sha": "af324f3f9cccb8bc82e0a49b47012741826f652d"
+      },
+      "description": "Compare options, record objections and make forecasts together. Keep a JSON decision record, open an offline board and review what happened later.",
+      "version": "0.2.1",
+      "author": {
+        "name": "ehartye"
+      },
+      "repository": "https://github.com/ehartye/agent-judgement",
       "license": "MIT"
     },
     {
