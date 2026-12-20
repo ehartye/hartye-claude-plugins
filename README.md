@@ -1,7 +1,6 @@
 # Hartye Claude Plugins
 
-A collection of Claude Code plugins for agentic development workflows, session
-analytics, sprite, layered vector and 3D model authoring, web-app video production, procedural game audio, writing craft, evidence-led project marketing, document publishing, knowledge management, and Salesforce automation.
+A collection of Claude Code plugins for agentic development workflows, sprite, layered vector and 3D model authoring, web-app video production, procedural game audio, writing craft, evidence-led project marketing, document publishing, knowledge management, and Salesforce automation.
 
 ## Installation
 
@@ -20,7 +19,6 @@ analytics, sprite, layered vector and 3D model authoring, web-app video producti
 /plugin install agent-marketing@hartye-plugins
 /plugin install sf-browser-control@hartye-plugins
 /plugin install h-superpowers@hartye-plugins
-/plugin install agent-stalker@hartye-plugins
 /plugin install md-publisher@hartye-plugins
 /plugin install wiki-master@hartye-plugins
 /plugin install academia-fetch@hartye-plugins
@@ -29,7 +27,6 @@ analytics, sprite, layered vector and 3D model authoring, web-app video producti
 /plugin install agent-game-studio@hartye-plugins
 /plugin install agent-sa@hartye-plugins
 /plugin install agent-stack@hartye-plugins
-/plugin install agent-judgement@hartye-plugins
 /plugin install agent-felucca@hartye-plugins
 /plugin install agent-vizard@hartye-plugins
 ```
@@ -50,7 +47,6 @@ analytics, sprite, layered vector and 3D model authoring, web-app video producti
 | [agent-marketing](https://github.com/ehartye/agent-marketing) | Evidence-led project marketing: audience and channels, paying-demand and non-English market research with sourced reports, campaigns, collateral, monitoring, reception and experiment decisions; nine skills, a portable ledger, Node CLI and local campaign desk |
 | [sf-browser-control](https://github.com/ehartye/sf-browser-control) | Salesforce browser automation via SF CLI - 45+ tools for session management, Lightning navigation, form filling, and Setup automation |
 | [h-superpowers](https://github.com/ehartye/hartye-superpowers) | An agentic skills framework for AI coding assistants - composable workflows for planning, TDD, debugging, and code review |
-| [agent-stalker](https://github.com/ehartye/agent-stalker) | Track agent team task assignment, messages, and tool use across Claude Code sessions into SQLite with queryable CLI and web dashboard |
 | [md-publisher](https://github.com/ehartye/md-publisher) | Turn markdown documents (with embedded mermaid) into themed, searchable, paged PDFs via WeasyPrint and Microsoft Word DOCX via python-docx - 6 bundled themes, interactive custom-theme creation, and a cross-platform Google Fonts installer |
 | [wiki-master](https://github.com/ehartye/wiki-master) | Maintain a Karpathy-style LLM wiki on Obsidian via the native obsidian CLI - discover and clip web sources, ingest PDFs/DOCX, then query, lint, and relink them into a cross-referenced knowledge vault |
 | [academia-fetch](https://github.com/ehartye/academia-fetch) | Find papers worth reading via OpenAlex, then retrieve them from academia.edu with your own subscription and stage them for wiki-master ingest - human-paced rather than a crawler, with an enforced per-run delay and ceiling, and an open-access short-circuit that skips the subscription when a paper is legitimately free elsewhere |
@@ -59,7 +55,6 @@ analytics, sprite, layered vector and 3D model authoring, web-app video producti
 | [agent-game-studio](https://github.com/ehartye/agent-game-studio) | Optional game-development role advice and wiki document and backlog maintenance, following project conventions |
 | [agent-sa](https://github.com/ehartye/agent-sa) | AI solutions architect workflow: turn a customer use case into one validated engagement file, then generate architecture diagrams, a self-contained deck, a demo runbook, a gated estimate and a delivery handoff from it. Six skills: sa-discover, sa-frame, sa-architect, sa-prototype, sa-scope, sa-deliver. Node.js 22+, no dependencies. |
 | [agent-stack](https://github.com/ehartye/agent-stack) | Compare and select frontier models, cloud agent backends and frontend stacks for AI products on AWS, Azure and Google Cloud: dated sourced facts, hard-constraint gates, per-route capacity arithmetic and checked decision records. Three skills: stack-models, stack-backend, stack-frontend. Node.js 22+, no dependencies. |
-| [agent-judgement](https://github.com/ehartye/agent-judgement) | Guided decision making: seven stages from framing to a look back, each person's first view kept, evidence in four bins, forecasts that can be marked, one JSON record per decision and an offline HTML board; no runtime |
 | [agent-felucca](https://github.com/ehartye/agent-felucca) | MIT-licensed 9-engine 48 kHz C/WASM synthesizer (`ANALOG`, `PHASE`, `LOFI`, `TRIO`, `WHEEL`, `NOISE`, `FM6`, `PHYS`, `DRUM`), LFOs and stereo chorus/delay/reverb FX, strict patch and 4-track pattern schemas, zero-C-compiler Float32 JS/TS custom-engine SDK, plain-HTTP LAN WAV preview, a live in-browser AudioWorklet host that plays the same WASM in real time, and native 48 kHz WAV handoff to `agent-beeps`; [live WASM showcase](https://ehartye.github.io/agent-felucca/) |
 | [agent-vizard](https://github.com/ehartye/agent-vizard) | MPL-2.0 audio-reactive visual synthesizer (built on VizardFM): 9 dual-target engines (*Vizard Hat*, *EYESY Orbit*, *Tek P31 Scope*, *Atari C240*, *LZX Rasterizer*, *DX7 Wireframe*, *Horizon World*, *Zenith World*, *Talking Head*) + Custom GLSL shaders, agent-sprites pixel-art layers with a placed viz stage, 28 palettes, 15 VJ stingers, deterministic Node 24 FFT/onset/timeline compiler, stepped Playwright + `ffmpeg-static` MP4/GIF/WebM & contact-sheet renderer, LAN preview, hardware `.syx` export, and `VizardSource` for live vizard textures and lights in web pages and games; [live Broadcast Playground](https://ehartye.github.io/agent-vizard/) |
 
