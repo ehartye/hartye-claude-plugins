@@ -42,11 +42,11 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ehartye/agent-meshes.git",
-        "ref": "v0.51.0",
-        "sha": "457e2fea2a8c2695400687431ec9afe468ec9331"
+        "ref": "v0.52.0",
+        "sha": "a250dc4d4449ef43ea8c9cedec2614c39e6e53a9"
       },
-      "description": "Named-part 3D authoring for coding agents: rigged, animated GLBs, verified builds and offline previews. Native Blender builds support declared files/trees, fixed environments, project roots, pins, shared defaults, batch hashing and bounded rollback reuse. Static-prop Unreal checks report geometry, collision and import settings, accept explicit import options and include signed-axis calibration. Mesh-from-arrays preserves UV and FLOAT_COLOR masks. Managed identity excludes generated Python bytecode; native previews inspect active vertex RGB. Includes researched tool selection for Blender Python, Unreal procedural meshes, R3F, Godot, Unity and code-CAD, project-owned face recipes, rig banks and character craft. A local animation library page imports Mixamo downloads into your own private folder with mannequin GIF previews, motion summaries, tags, copyable move sets and git sync. Eight skills cover selection, setup, authoring, rigging, animations, building, believable form and quality review.",
-      "version": "0.51.0",
+      "description": "Named-part 3D authoring for coding agents: rigged, animated GLBs, verified builds and offline previews. Native Blender builds support declared files/trees, fixed environments, project roots, pins, shared defaults, batch hashing and bounded rollback reuse. Static-prop Unreal checks report geometry, collision and import settings, accept explicit import options and include signed-axis calibration. Mesh-from-arrays preserves UV and FLOAT_COLOR masks. Managed identity excludes generated Python bytecode; native previews inspect active vertex RGB. Includes researched tool selection for Blender Python, Unreal procedural meshes, R3F, Godot, Unity and code-CAD, project-owned face recipes, rig banks and character craft. A local animation library page imports Mixamo downloads into your own private folder with mannequin GIF previews, motion summaries, tags, copyable move sets and git sync. Structured acceptance criteria evaluate a model, drive a repair loop and build a sign-off page. Eight skills cover selection, setup, authoring, rigging, animations, building, believable form and quality review.",
+      "version": "0.52.0",
       "author": {
         "name": "ehartye"
       },
